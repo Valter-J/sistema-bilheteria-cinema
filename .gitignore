@@ -1,0 +1,9 @@
+# Executáveis gerados localmente
+*.exe
+/bilheteria
+
+# Arquivos de compilação e temporários
+*.o
+*.obj
+*.tmp
+*~
